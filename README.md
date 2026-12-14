@@ -1,12 +1,13 @@
 # Co-DKG Pilot Demonstrator
 
-An interactive knowledge graph built from the outputs of two co-design workshops. The pilot tested a method and toolkit for turning workshop activity into an interactive knowledge graph of sustainable design trade-offs.
+Co-DKG (Co-Creating Design Knowledge Graphs) is a project developing a method and toolkit that lets designers collectively map design knowledge as an interactive knowledge graph. The page presenats an interactive design knowledge graph built from the outputs of two co-design workshops. The pilot tested a method and toolkit for turning workshop activity into an interactive knowledge graph of sustainable design trade-offs for architecture. 
 
-**View the demonstrator:** https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/
+**See the pilot outcomes:** [Co-DKG Pilot Demonstrator](https://mahmud-tantoush.github.io/CoDkgPilot/)
+**Use the toolkit for your own Co-DKG:** [mahmud-tantoush.github.io/CoDkgToolkit](https://mahmud-tantoush.github.io/CoDkgToolkit/)
 
 ## About the pilot
 
-Across two workshops, 15 master's architecture students and 15 guest practitioners from industry worked in six theme groups. The groups were based on the six themes of the RIBA Climate Framework:
+Across two workshops, approx. 15 master's architecture students and 15 guest practitioners from industry worked in six theme groups. The groups were based on the six themes of the RIBA Climate Framework:
 
 - Human Factors
 - Circular Economy
